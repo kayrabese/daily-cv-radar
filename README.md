@@ -13,7 +13,7 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
 ## 🗞️ Latest Digest
 
 <!-- CV_DIGEST:START -->
-### 📅 2026-12-12 — Daily Computer Vision Radar
+### 📅 2026-12-13 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
 - **[Preserving Open-Vocabulary Semantics in Binary Head One-Stage Detectors](http://arxiv.org/abs/2612.16873v1)** *(Published: 2026-12-10 | Baichen Fan, Chongxi Meng et al.)*
@@ -24,11 +24,11 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
   > Round-the-clock wide-area surveillance often requires detecting targets only a few pixels wide under varying illumination, motivating paired visible--thermal (RGBT) sensing. On a s...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `91,988` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,006` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,026` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,035` | `Python`
   > We write your reusable computer vision tools. 💜
-- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,285` | `Jupyter Notebook`
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,283` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples
 <!-- CV_DIGEST:END -->
 
