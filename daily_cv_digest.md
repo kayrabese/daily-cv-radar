@@ -1,5 +1,20 @@
 # 📡 Daily Computer Vision Digest Archive
 
+### 📅 2026-12-14 — Daily Computer Vision Radar
+
+#### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
+- No new papers fetched today.
+
+#### 💻 Active & Trending GitHub Repositories (Last 7 Days)
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,044` | `C++`
+  > Open Source Computer Vision Library
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,047` | `Python`
+  > We write your reusable computer vision tools. 💜
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,283` | `Jupyter Notebook`
+  > Learn OpenCV  : C++ and Python Examples
+
+---
+
 ### 📅 2026-12-13 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
