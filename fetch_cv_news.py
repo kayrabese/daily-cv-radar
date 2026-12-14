@@ -1,6 +1,8 @@
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -27,10 +29,34 @@ def fetch_arxiv_papers(max_results: int = 3) -> list[dict]:
         }
     )
     url = f"https://export.arxiv.org/api/query?{params}"
-    req = urllib.request.Request(url, headers={"User-Agent": "daily-cv-radar-bot/1.0"})
+    headers = {
+        "User-Agent": "daily-cv-radar/1.0 (+https://github.com/kayrabese/daily-cv-radar)"
+    }
 
-    with urllib.request.urlopen(req, timeout=20) as response:
-        xml_data = response.read()
+    xml_data = None
+    for attempt in range(1, 4):
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=25) as response:
+                xml_data = response.read()
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 3:
+                wait = attempt * 10
+                print(f"arXiv 429 rate limit (deneme {attempt}/3). {wait} sn bekleniyor...")
+                time.sleep(wait)
+            else:
+                print(f"arXiv API hatasi ({e.code}), makale adimi atlanarak devam ediliyor.")
+                return []
+        except Exception as e:
+            if attempt < 3:
+                time.sleep(attempt * 5)
+            else:
+                print(f"arXiv baglanti hatasi ({e}), makale adimi atlanarak devam ediliyor.")
+                return []
+
+    if not xml_data:
+        return []
 
     root = ET.fromstring(xml_data)
     ns = {"atom": "http://www.w3.org/2005/Atom"}
@@ -77,15 +103,19 @@ def fetch_github_repos(max_results: int = 3) -> list[dict]:
 
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "daily-cv-radar-bot/1.0",
+        "User-Agent": "daily-cv-radar/1.0",
     }
     token = os.getenv("GITHUB_TOKEN")
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=20) as response:
-        data = json.loads(response.read().decode("utf-8"))
+    try:
+        with urllib.request.urlopen(req, timeout=20) as response:
+            data = json.loads(response.read().decode("utf-8"))
+    except Exception as e:
+        print(f"GitHub API hatasi ({e}), repo adimi atlanarak devam ediliyor.")
+        return []
 
     repos = []
     for item in data.get("items", []):
