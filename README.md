@@ -13,17 +13,22 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
 ## 🗞️ Latest Digest
 
 <!-- CV_DIGEST:START -->
-### 📅 2026-12-14 — Daily Computer Vision Radar
+### 📅 2026-12-15 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
-- No new papers fetched today.
+- **[LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence](http://arxiv.org/abs/2612.18693v1)** *(Published: 2026-12-11 | Youngbeom Yoo, Seoung Wug Oh et al.)*
+  > Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the...
+- **[DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection](http://arxiv.org/abs/2612.18621v1)** *(Published: 2026-12-11 | Chao Dong, Xi Xu et al.)*
+  > Aerial images often contain crowded clusters and isolated tiny objects within the same scene, creating conflicting contextual requirements: dense regions require localized processi...
+- **[Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework](http://arxiv.org/abs/2612.18392v1)** *(Published: 2026-12-11 | Zarin Anjum Madhiha, Antar Mazumder et al.)*
+  > Autonomous aerial vehicles, such as drones, show great promise for search-and-rescue missions in flooded regions, but they must balance payload against flight time. Depth sensors s...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,044` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,052` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,047` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,051` | `Python`
   > We write your reusable computer vision tools. 💜
-- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,283` | `Jupyter Notebook`
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,285` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples
 <!-- CV_DIGEST:END -->
 
