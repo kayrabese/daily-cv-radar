@@ -24,9 +24,9 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
   > Signature verification on cheques is still central to how banks confirm a transaction is legitimate. Despite the rise of digital payments, cheques remain common, especially among c...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,063` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,064` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,057` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,062` | `Python`
   > We write your reusable computer vision tools. 💜
 - **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,289` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples
