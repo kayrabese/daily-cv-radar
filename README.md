@@ -16,19 +16,19 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
 ### 📅 2026-12-16 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
-- **[YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO](http://arxiv.org/abs/2612.22727v1)** *(Published: 2026-12-14 | Michael Holm, Guang Lin)*
-  > YOLOEZ is an open-source, cross-platform desktop application that provides a complete, no-code pipeline for developing and deploying YOLO11 (You Only Look Once) computer vision mod...
-- **[Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models](http://arxiv.org/abs/2612.22626v1)** *(Published: 2026-12-14 | Johannes Theodoridis, Johannes Maucher et al.)*
-  > In this work, we contribute a comprehensive and standardized comparison of deep learning methods for object detection and instance segmentation with a focus on model robustness and...
-- **[Aligning Box Coordinates with Geometry for Generative Oriented Object Detection](http://arxiv.org/abs/2612.21767v1)** *(Published: 2026-12-14 | Chengfeng Liu, Haoran Zhu et al.)*
-  > Recent studies have explored new generative formulations of object detection based on diffusion or Flow Matching (FM), offering notable flexibility during inference. However, when...
+- **[Stronger Together, Robust Apart? Rethinking Modality Robustness in Multimodal Object Detection](http://arxiv.org/abs/2612.24651v1)** *(Published: 2026-12-15 | Maoxun Yuan, Qihao Xu et al.)*
+  > RGB-infrared object detection exploits complementary visual and thermal information, yet multimodal joint training may compromise the robustness of individual modalities. In this p...
+- **[Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images](http://arxiv.org/abs/2612.24041v1)** *(Published: 2026-12-15 | Changyu Gu, Ying Fu et al.)*
+  > Feature Pyramid Networks (FPNs) are widely used for multi-scale oriented object detection in remote sensing images. In the top-down pathway of FPN, deep semantic features are upsam...
+- **[Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification](http://arxiv.org/abs/2612.23970v1)** *(Published: 2026-12-15 | Gopinath Behera, Vadlamani Ravi)*
+  > Signature verification on cheques is still central to how banks confirm a transaction is legitimate. Despite the rise of digital payments, cheques remain common, especially among c...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,061` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,063` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,052` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,057` | `Python`
   > We write your reusable computer vision tools. 💜
-- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,288` | `Jupyter Notebook`
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,289` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples
 <!-- CV_DIGEST:END -->
 
