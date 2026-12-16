@@ -13,22 +13,22 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
 ## 🗞️ Latest Digest
 
 <!-- CV_DIGEST:START -->
-### 📅 2026-12-15 — Daily Computer Vision Radar
+### 📅 2026-12-16 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
-- **[LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence](http://arxiv.org/abs/2612.18693v1)** *(Published: 2026-12-11 | Youngbeom Yoo, Seoung Wug Oh et al.)*
-  > Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the...
-- **[DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection](http://arxiv.org/abs/2612.18621v1)** *(Published: 2026-12-11 | Chao Dong, Xi Xu et al.)*
-  > Aerial images often contain crowded clusters and isolated tiny objects within the same scene, creating conflicting contextual requirements: dense regions require localized processi...
-- **[Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework](http://arxiv.org/abs/2612.18392v1)** *(Published: 2026-12-11 | Zarin Anjum Madhiha, Antar Mazumder et al.)*
-  > Autonomous aerial vehicles, such as drones, show great promise for search-and-rescue missions in flooded regions, but they must balance payload against flight time. Depth sensors s...
+- **[YOLOEZ: A Graphical Interface for Data Labeling, Training, and Inference with YOLO](http://arxiv.org/abs/2612.22727v1)** *(Published: 2026-12-14 | Michael Holm, Guang Lin)*
+  > YOLOEZ is an open-source, cross-platform desktop application that provides a complete, no-code pipeline for developing and deploying YOLO11 (You Only Look Once) computer vision mod...
+- **[Robustness and Out-of-Distribution Generalization in Object Detection and Instance Segmentation Models](http://arxiv.org/abs/2612.22626v1)** *(Published: 2026-12-14 | Johannes Theodoridis, Johannes Maucher et al.)*
+  > In this work, we contribute a comprehensive and standardized comparison of deep learning methods for object detection and instance segmentation with a focus on model robustness and...
+- **[Aligning Box Coordinates with Geometry for Generative Oriented Object Detection](http://arxiv.org/abs/2612.21767v1)** *(Published: 2026-12-14 | Chengfeng Liu, Haoran Zhu et al.)*
+  > Recent studies have explored new generative formulations of object detection based on diffusion or Flow Matching (FM), offering notable flexibility during inference. However, when...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,052` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,061` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,051` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,052` | `Python`
   > We write your reusable computer vision tools. 💜
-- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,285` | `Jupyter Notebook`
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,288` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples
 <!-- CV_DIGEST:END -->
 
