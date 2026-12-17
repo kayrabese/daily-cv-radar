@@ -13,20 +13,20 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
 ## 🗞️ Latest Digest
 
 <!-- CV_DIGEST:START -->
-### 📅 2026-12-16 — Daily Computer Vision Radar
+### 📅 2026-12-17 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
-- **[Stronger Together, Robust Apart? Rethinking Modality Robustness in Multimodal Object Detection](http://arxiv.org/abs/2612.24651v1)** *(Published: 2026-12-15 | Maoxun Yuan, Qihao Xu et al.)*
-  > RGB-infrared object detection exploits complementary visual and thermal information, yet multimodal joint training may compromise the robustness of individual modalities. In this p...
-- **[Frequency-Aware Spatial Alignment for Oriented Object Detection in Remote Sensing Images](http://arxiv.org/abs/2612.24041v1)** *(Published: 2026-12-15 | Changyu Gu, Ying Fu et al.)*
-  > Feature Pyramid Networks (FPNs) are widely used for multi-scale oriented object detection in remote sensing images. In the top-down pathway of FPN, deep semantic features are upsam...
-- **[Enhancing Trust in Automated Banking: An Explainable Deep Learning Approach to Forged Cheque Signature Verification](http://arxiv.org/abs/2612.23970v1)** *(Published: 2026-12-15 | Gopinath Behera, Vadlamani Ravi)*
-  > Signature verification on cheques is still central to how banks confirm a transaction is legitimate. Despite the rise of digital payments, cheques remain common, especially among c...
+- **[PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection](http://arxiv.org/abs/2612.26023v1)** *(Published: 2026-12-16 | Yi Xu, Ruichao Hou et al.)*
+  > Exploiting complementary optical and acoustic cues from RGB cameras and forward-looking sonar is important for underwater object detection in complex marine environments. However,...
+- **[Multi-Expert Anatomy-Guided Negotiation (MEAG) for Object Detection in Fetal Echocardiography](http://arxiv.org/abs/2612.25942v1)** *(Published: 2026-12-16 | Yuyuan Bao, Camilla Fazi et al.)*
+  > Fetal echocardiographic object detection is challenging because cardiac structures vary in size, and smaller structures often exhibit low contrast, ambiguous boundaries, and dense...
+- **[Difference-Guided Gating Method for High-Fidelity Fetal Heart Ultrasound Object Detection](http://arxiv.org/abs/2612.25908v1)** *(Published: 2026-12-16 | Wenda Qi, MingYam Yeung et al.)*
+  > In fetal echocardiography, cardiac anatomical structures exhibit unique, subtle morphological features that are challenging to detect. To address this issue, we developed DGM (Diff...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,064` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,076` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,062` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,073` | `Python`
   > We write your reusable computer vision tools. 💜
 - **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,289` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples
