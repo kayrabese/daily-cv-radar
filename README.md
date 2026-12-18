@@ -13,20 +13,20 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
 ## 🗞️ Latest Digest
 
 <!-- CV_DIGEST:START -->
-### 📅 2026-12-17 — Daily Computer Vision Radar
+### 📅 2026-12-18 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
-- **[PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection](http://arxiv.org/abs/2612.26023v1)** *(Published: 2026-12-16 | Yi Xu, Ruichao Hou et al.)*
-  > Exploiting complementary optical and acoustic cues from RGB cameras and forward-looking sonar is important for underwater object detection in complex marine environments. However,...
-- **[Multi-Expert Anatomy-Guided Negotiation (MEAG) for Object Detection in Fetal Echocardiography](http://arxiv.org/abs/2612.25942v1)** *(Published: 2026-12-16 | Yuyuan Bao, Camilla Fazi et al.)*
-  > Fetal echocardiographic object detection is challenging because cardiac structures vary in size, and smaller structures often exhibit low contrast, ambiguous boundaries, and dense...
-- **[Difference-Guided Gating Method for High-Fidelity Fetal Heart Ultrasound Object Detection](http://arxiv.org/abs/2612.25908v1)** *(Published: 2026-12-16 | Wenda Qi, MingYam Yeung et al.)*
-  > In fetal echocardiography, cardiac anatomical structures exhibit unique, subtle morphological features that are challenging to detect. To address this issue, we developed DGM (Diff...
+- **[SGNet: A Scan-then-Gaze Network for Efficient Moving Object Detection in Satellite Videos](http://arxiv.org/abs/2612.28988v1)** *(Published: 2026-12-17 | Hongge Li, Qiang Ling et al.)*
+  > Moving object detection (MOD) in satellite videos is a challenging task due to small target sizes, large-scale scenes, and complex background clutter. Motion cues in videos can oft...
+- **[Region-of-Interest Warping for Efficient Semantic Segmentation of Driving Scenes](http://arxiv.org/abs/2612.28637v1)** *(Published: 2026-12-17 | Timo Bartels, Danish Nazir et al.)*
+  > A deep neural network (DNN) for semantic segmentation classifies each pixel of an input image. Typically, this is done by convolutional neural networks or transformers, which assig...
+- **[Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking](http://arxiv.org/abs/2612.28607v1)** *(Published: 2026-12-17 | Theo Zimmermann, Markus Käppeler et al.)*
+  > Fast and accurate 3D object detection and tracking are essential for autonomous driving. Recent camera-based methods benefit from large pretrained vision transformers (ViTs) and hi...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,076` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,093` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,073` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,106` | `Python`
   > We write your reusable computer vision tools. 💜
 - **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,289` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples
