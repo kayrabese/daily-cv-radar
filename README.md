@@ -13,7 +13,7 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
 ## 🗞️ Latest Digest
 
 <!-- CV_DIGEST:START -->
-### 📅 2026-12-19 — Daily Computer Vision Radar
+### 📅 2026-12-20 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
 - **[SGNet: A Scan-then-Gaze Network for Efficient Moving Object Detection in Satellite Videos](http://arxiv.org/abs/2612.28988v1)** *(Published: 2026-12-17 | Hongge Li, Qiang Ling et al.)*
@@ -24,11 +24,11 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
   > Fast and accurate 3D object detection and tracking are essential for autonomous driving. Recent camera-based methods benefit from large pretrained vision transformers (ViTs) and hi...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,103` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,112` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,151` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,184` | `Python`
   > We write your reusable computer vision tools. 💜
-- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,289` | `Jupyter Notebook`
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,290` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples
 <!-- CV_DIGEST:END -->
 
