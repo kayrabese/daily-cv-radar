@@ -13,22 +13,22 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
 ## 🗞️ Latest Digest
 
 <!-- CV_DIGEST:START -->
-### 📅 2026-12-20 — Daily Computer Vision Radar
+### 📅 2026-12-21 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
-- **[SGNet: A Scan-then-Gaze Network for Efficient Moving Object Detection in Satellite Videos](http://arxiv.org/abs/2612.28988v1)** *(Published: 2026-12-17 | Hongge Li, Qiang Ling et al.)*
-  > Moving object detection (MOD) in satellite videos is a challenging task due to small target sizes, large-scale scenes, and complex background clutter. Motion cues in videos can oft...
-- **[Region-of-Interest Warping for Efficient Semantic Segmentation of Driving Scenes](http://arxiv.org/abs/2612.28637v1)** *(Published: 2026-12-17 | Timo Bartels, Danish Nazir et al.)*
-  > A deep neural network (DNN) for semantic segmentation classifies each pixel of an input image. Typically, this is done by convolutional neural networks or transformers, which assig...
-- **[Objectness-Guided Adaptive Patch Tokenization for Efficient 3D Object Detection and Tracking](http://arxiv.org/abs/2612.28607v1)** *(Published: 2026-12-17 | Theo Zimmermann, Markus Käppeler et al.)*
-  > Fast and accurate 3D object detection and tracking are essential for autonomous driving. Recent camera-based methods benefit from large pretrained vision transformers (ViTs) and hi...
+- **[Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking](http://arxiv.org/abs/2612.30853v1)** *(Published: 2026-12-18 | Yifan Hu, Ziqi Zhou et al.)*
+  > Query-based multi-object tracking (MOT) integrates object detection and trajectory association into a unified framework. Its query propagation mechanism improves temporal modeling...
+- **[Controllable Synthetic Data for Data-Efficient Object Detection](http://arxiv.org/abs/2612.30551v1)** *(Published: 2026-12-18 | Jose R. Peña-Seco, Jonay Suárez-Ramírez et al.)*
+  > The performance of object detectors depends on the availability and diversity of representative training data, which are difficult to obtain in complex real-world environments, esp...
+- **[Revisiting Point Cloud Representations Across Heterogeneous Sensors](http://arxiv.org/abs/2612.30305v1)** *(Published: 2026-12-18 | Laurenz Reichardt, Mario Speckert et al.)*
+  > This work empirically investigates point cloud data representations and fundamental learned operators for deep learning based 3D object detection across four sensor types: stereo c...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,112` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,127` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,184` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,220` | `Python`
   > We write your reusable computer vision tools. 💜
-- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,290` | `Jupyter Notebook`
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,293` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples
 <!-- CV_DIGEST:END -->
 

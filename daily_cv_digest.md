@@ -1,5 +1,25 @@
 # 📡 Daily Computer Vision Digest Archive
 
+### 📅 2026-12-21 — Daily Computer Vision Radar
+
+#### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
+- **[Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking](http://arxiv.org/abs/2612.30853v1)** *(Published: 2026-12-18 | Yifan Hu, Ziqi Zhou et al.)*
+  > Query-based multi-object tracking (MOT) integrates object detection and trajectory association into a unified framework. Its query propagation mechanism improves temporal modeling...
+- **[Controllable Synthetic Data for Data-Efficient Object Detection](http://arxiv.org/abs/2612.30551v1)** *(Published: 2026-12-18 | Jose R. Peña-Seco, Jonay Suárez-Ramírez et al.)*
+  > The performance of object detectors depends on the availability and diversity of representative training data, which are difficult to obtain in complex real-world environments, esp...
+- **[Revisiting Point Cloud Representations Across Heterogeneous Sensors](http://arxiv.org/abs/2612.30305v1)** *(Published: 2026-12-18 | Laurenz Reichardt, Mario Speckert et al.)*
+  > This work empirically investigates point cloud data representations and fundamental learned operators for deep learning based 3D object detection across four sensor types: stereo c...
+
+#### 💻 Active & Trending GitHub Repositories (Last 7 Days)
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,127` | `C++`
+  > Open Source Computer Vision Library
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,220` | `Python`
+  > We write your reusable computer vision tools. 💜
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,293` | `Jupyter Notebook`
+  > Learn OpenCV  : C++ and Python Examples
+
+---
+
 ### 📅 2026-12-20 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
