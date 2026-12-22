@@ -13,20 +13,20 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
 ## 🗞️ Latest Digest
 
 <!-- CV_DIGEST:START -->
-### 📅 2026-12-21 — Daily Computer Vision Radar
+### 📅 2026-12-22 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
-- **[Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking](http://arxiv.org/abs/2612.30853v1)** *(Published: 2026-12-18 | Yifan Hu, Ziqi Zhou et al.)*
-  > Query-based multi-object tracking (MOT) integrates object detection and trajectory association into a unified framework. Its query propagation mechanism improves temporal modeling...
-- **[Controllable Synthetic Data for Data-Efficient Object Detection](http://arxiv.org/abs/2612.30551v1)** *(Published: 2026-12-18 | Jose R. Peña-Seco, Jonay Suárez-Ramírez et al.)*
-  > The performance of object detectors depends on the availability and diversity of representative training data, which are difficult to obtain in complex real-world environments, esp...
-- **[Revisiting Point Cloud Representations Across Heterogeneous Sensors](http://arxiv.org/abs/2612.30305v1)** *(Published: 2026-12-18 | Laurenz Reichardt, Mario Speckert et al.)*
-  > This work empirically investigates point cloud data representations and fundamental learned operators for deep learning based 3D object detection across four sensor types: stereo c...
+- **[Each Camera Teaches the Other: Cross-Sensor Feature Prediction for Semi-Supervised Visible-Infrared Perception](http://arxiv.org/abs/2612.34564v1)** *(Published: 2026-12-21 | Prashant Pandey)*
+  > Labeling paired visible and infrared images is slow and costly. Semi-supervised learning eases this burden, yet current frameworks learn from unlabeled pairs only through task pred...
+- **[MLLM-guided Visible-Event Moving Object Detection with Motion-Discriminative Learning](http://arxiv.org/abs/2612.34218v1)** *(Published: 2026-12-21 | Qianjun Zhang, Jie Liao et al.)*
+  > Compared with conventional object detection, moving object detection (MOD) requires distinguishing moving targets from stationary objects, which often appear as confusing distracto...
+- **[SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection](http://arxiv.org/abs/2612.34213v1)** *(Published: 2026-12-21 | Smit Kadvani, Shriya Gumber et al.)*
+  > An object query in a LiDAR detector has an estimated position. How much does it gain by reading features far from that position? We test this question in a reimplementation of Pil-...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,127` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,137` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,220` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,243` | `Python`
   > We write your reusable computer vision tools. 💜
 - **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,293` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples

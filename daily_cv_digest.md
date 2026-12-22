@@ -1,5 +1,25 @@
 # 📡 Daily Computer Vision Digest Archive
 
+### 📅 2026-12-22 — Daily Computer Vision Radar
+
+#### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
+- **[Each Camera Teaches the Other: Cross-Sensor Feature Prediction for Semi-Supervised Visible-Infrared Perception](http://arxiv.org/abs/2612.34564v1)** *(Published: 2026-12-21 | Prashant Pandey)*
+  > Labeling paired visible and infrared images is slow and costly. Semi-supervised learning eases this burden, yet current frameworks learn from unlabeled pairs only through task pred...
+- **[MLLM-guided Visible-Event Moving Object Detection with Motion-Discriminative Learning](http://arxiv.org/abs/2612.34218v1)** *(Published: 2026-12-21 | Qianjun Zhang, Jie Liao et al.)*
+  > Compared with conventional object detection, moving object detection (MOD) requires distinguishing moving targets from stationary objects, which often appear as confusing distracto...
+- **[SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection](http://arxiv.org/abs/2612.34213v1)** *(Published: 2026-12-21 | Smit Kadvani, Shriya Gumber et al.)*
+  > An object query in a LiDAR detector has an estimated position. How much does it gain by reading features far from that position? We test this question in a reimplementation of Pil-...
+
+#### 💻 Active & Trending GitHub Repositories (Last 7 Days)
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,137` | `C++`
+  > Open Source Computer Vision Library
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,243` | `Python`
+  > We write your reusable computer vision tools. 💜
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,293` | `Jupyter Notebook`
+  > Learn OpenCV  : C++ and Python Examples
+
+---
+
 ### 📅 2026-12-21 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
