@@ -13,22 +13,22 @@ An automated GitHub Actions pipeline that curates the latest **Computer Vision, 
 ## 🗞️ Latest Digest
 
 <!-- CV_DIGEST:START -->
-### 📅 2026-12-22 — Daily Computer Vision Radar
+### 📅 2026-12-23 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
-- **[Each Camera Teaches the Other: Cross-Sensor Feature Prediction for Semi-Supervised Visible-Infrared Perception](http://arxiv.org/abs/2612.34564v1)** *(Published: 2026-12-21 | Prashant Pandey)*
-  > Labeling paired visible and infrared images is slow and costly. Semi-supervised learning eases this burden, yet current frameworks learn from unlabeled pairs only through task pred...
-- **[MLLM-guided Visible-Event Moving Object Detection with Motion-Discriminative Learning](http://arxiv.org/abs/2612.34218v1)** *(Published: 2026-12-21 | Qianjun Zhang, Jie Liao et al.)*
-  > Compared with conventional object detection, moving object detection (MOD) requires distinguishing moving targets from stationary objects, which often appear as confusing distracto...
-- **[SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection](http://arxiv.org/abs/2612.34213v1)** *(Published: 2026-12-21 | Smit Kadvani, Shriya Gumber et al.)*
-  > An object query in a LiDAR detector has an estimated position. How much does it gain by reading features far from that position? We test this question in a reimplementation of Pil-...
+- **[FAQC-DETR:Foreground Prior-Guided Asymmetric Query Competition for Maritime Small Object Detection](http://arxiv.org/abs/2612.36696v1)** *(Published: 2026-12-22 | Chenfei Hou, Hui Xu et al.)*
+  > In maritime search and rescue, background pruning reduces computation but risks missing small objects. Spatial weighting mitigates this risk by focusing on potential objects while...
+- **[FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region](http://arxiv.org/abs/2612.36624v1)** *(Published: 2026-12-22 | Sungjun Shin)*
+  > In oblique aerial images, vehicles can remain visible well beyond the boundaries of a detector's 3D output region. We present FoVDet3D, a multi-camera detector for unmanned aerial...
+- **[ManiOOV: Dual-Sided Manifold Learning for Few-Shot Out-of-Vocabulary Object Detection](http://arxiv.org/abs/2612.36264v1)** *(Published: 2026-12-22 | Chenghao Huang, Binyi Su et al.)*
+  > Few-shot out-of-vocabulary object detection (FOOV) aims to recognize in-vocabulary (IV) objects with limited annotations while rejecting objects beyond a predefined vocabulary. How...
 
 #### 💻 Active & Trending GitHub Repositories (Last 7 Days)
-- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,137` | `C++`
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,147` | `C++`
   > Open Source Computer Vision Library
-- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,243` | `Python`
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,274` | `Python`
   > We write your reusable computer vision tools. 💜
-- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,293` | `Jupyter Notebook`
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,292` | `Jupyter Notebook`
   > Learn OpenCV  : C++ and Python Examples
 <!-- CV_DIGEST:END -->
 
