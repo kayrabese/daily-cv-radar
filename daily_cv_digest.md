@@ -1,5 +1,25 @@
 # 📡 Daily Computer Vision Digest Archive
 
+### 📅 2026-12-25 — Daily Computer Vision Radar
+
+#### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
+- **[$S^2$-POEM: Spiking Sparse Networks with Polarity-Encoded Motion Learning for Event-Based Small Object Detection](http://arxiv.org/abs/2612.41171v1)** *(Published: 2026-12-24 | Rongsheng Xie, Shiman He et al.)*
+  > Event-based small object detection (EVSOD) is crucial for scenarios involving high-speed motion and complex backgrounds, such as anti-UAV applications. Since small objects lack app...
+- **[Physics-Guided Parameter-Efficient Visible-to-Infrared Image Translation with Dual Inference Calibration](http://arxiv.org/abs/2612.41124v1)** *(Published: 2026-12-24 | Jingqi Hou, Yongjian Deng)*
+  > Adapting a large RGB-to-infrared generator to multiple domains can duplicate model weights, while differences in image brightness can obscure errors in scene structure. We introduc...
+- **[Reference-guided Video Camouflaged Object Detection](http://arxiv.org/abs/2612.40792v1)** *(Published: 2026-12-24 | Xin Zhang, Keren Fu et al.)*
+  > Video camouflaged object detection (VCOD) is severely challenged by the extreme similarity between targets and background, where existing methods relying solely on appearance and m...
+
+#### 💻 Active & Trending GitHub Repositories (Last 7 Days)
+- **[opencv/opencv](https://github.com/opencv/opencv)** — ⭐ `92,175` | `C++`
+  > Open Source Computer Vision Library
+- **[roboflow/supervision](https://github.com/roboflow/supervision)** — ⭐ `52,306` | `Python`
+  > We write your reusable computer vision tools. 💜
+- **[spmallick/learnopencv](https://github.com/spmallick/learnopencv)** — ⭐ `23,295` | `Jupyter Notebook`
+  > Learn OpenCV  : C++ and Python Examples
+
+---
+
 ### 📅 2026-12-24 — Daily Computer Vision Radar
 
 #### 📄 Latest arXiv Papers (YOLO / OpenCV / Object Detection)
